@@ -9,7 +9,7 @@ from langchain_community.document_loaders import PyPDFLoader
 # from langchain_chroma import Chroma
 
 load_dotenv(override=True)
-model = ChatMistralAI(model="ministral-8b-2512", api_key=os.getenv("MISTRAL_API_KEY"))
+model = ChatMistralAI(model="mistral-small-2506", api_key=os.getenv("MISTRAL_API_KEY"))
 skills_dir = os.path.join(os.getcwd(), 'skills')
 checkpointer = MemorySaver()
 
