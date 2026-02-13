@@ -1,0 +1,7 @@
+dotenv
+deepagents
+langchain-mistralai
+langchain-community
+langchain-chroma
+pypdf
+streamlit
